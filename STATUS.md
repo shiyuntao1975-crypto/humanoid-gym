@@ -1,10 +1,10 @@
 # 4090 训练状态（自动推送）
 
-- 更新时间: 2026-12-21 01:23:01
+- 更新时间: 2026-12-21 01:53:01
 
 ## GPU
-0, NVIDIA GeForce RTX 4090, 55 %, 7557 MiB
-1, NVIDIA GeForce RTX 4090, 75 %, 13149 MiB
+0, NVIDIA GeForce RTX 4090, 56 %, 7563 MiB
+1, NVIDIA GeForce RTX 4090, 73 %, 13149 MiB
 
 ## humanoid-gym 训练进程
 3227097 timeout 6h python scripts/train.py algo=ppo_roa_train task=G1/hdmi/push_door-hand-c10 task.num_envs=4096 headless=true wandb.mode=offline hydra.run.dir=/home/robot/iros27/HDMI/outputs/r1/c10
