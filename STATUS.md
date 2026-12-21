@@ -1,10 +1,10 @@
 # 4090 训练状态（自动推送）
 
-- 更新时间: 2026-12-21 11:23:01
+- 更新时间: 2026-12-21 11:53:01
 
 ## GPU
-0, NVIDIA GeForce RTX 4090, 3 %, 7763 MiB
-1, NVIDIA GeForce RTX 4090, 0 %, 17 MiB
+0, NVIDIA GeForce RTX 4090, 57 %, 7828 MiB
+1, NVIDIA GeForce RTX 4090, 0 %, 4737 MiB
 
 ## humanoid-gym 训练进程
 
